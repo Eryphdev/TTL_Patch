@@ -1,0 +1,5 @@
+"Name","QuestName","RewardType","Amount","CurrencyLabel","WeaponName","ItemName","EquipmentName"
+QReward_InterruptedCycle_XP,Qst_InterruptedCycle,XP,1500,,,,
+QReward_InterruptedCycle_ChronoBow,Qst_InterruptedCycle,WEAPON,1,,Wep_ChronoBow,,
+QReward_BlindWatchmaker_Currency,Qst_BlindWatchmaker,CURRENCY,600,€,,,
+QReward_BlindWatchmaker_Ring,Qst_BlindWatchmaker,EQUIPMENT,1,,,,Eq_Ring_TBD

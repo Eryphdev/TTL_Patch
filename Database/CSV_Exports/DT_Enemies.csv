@@ -1,0 +1,3 @@
+"Name","DisplayName","Level","MaxHP","ATBSpeed","DropItemID","RewardWeaponXP","RewardSkillXP","Mult_Rapier","Mult_Crossbow","Mult_ChronoBow","Mult_MagicStaff","Mult_Grimoire","Lore"
+Enm_Automaton,(PH) Autómata Centinela,14,4500,0.24,Itm_BrassGear,150,220,1.5,1.0,1.5,1.0,0.5,Constructo relojero que patrulla la Torre. Su blindaje frontal resiste explosiones arcanas pero presenta fisuras ante estoques de precisión y distorsiones temporales.
+Enm_SoulDoll,(PH) Muñeca Roba-Almas,15,3200,0.31,Itm_DollCore,200,300,1.0,1.5,0.5,1.5,2.0,Muñeca de porcelana diseñada para interceptar las almas recién liberadas al ciclo de reencarnación. Muy vulnerable a disparos de ballesta y magia suprema.

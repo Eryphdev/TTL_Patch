@@ -1,0 +1,4 @@
+"Name","DisplayName","Archetype1Name","Archetype2Name","Archetype3Name","ShiftBonusText","ShiftPenaltyText","EntryATBBoost","Description"
+Form_ApexStrike,(PH) Apex Strike,Arch_Corsair,Arch_Chrono,Arch_Vanguard,'+20% Barra ATB inicial al grupo al hacer Shift.,Sin penalización,20,(PH) Nombre provisional de una formación compuesta por tres arquetipos.
+Form_CataclysmTriad,(PH) Tríada del Cataclismo,Arch_Arcanist,Arch_Arcanist,Arch_Chrono,Daño Mágico Grupal +65% y coste de MP -25%.,Defensa Física del grupo -30%,10,(PH) Formación ofensiva mágica con arquetipos repetidos.
+Form_ImmortalBastion,(PH) Bastión Inmortal,Arch_Cleric,Arch_Chrono,Arch_Vanguard,Activa Auto-Lázaro grupal y regenera 15% HP al entrar.,Daño ofensivo total -25%,15,(PH) Formación defensiva de supervivencia.

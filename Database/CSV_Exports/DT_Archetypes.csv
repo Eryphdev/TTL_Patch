@@ -1,0 +1,8 @@
+"Name","ArchetypeName","RightHandWeaponTag","LeftHandWeaponTag","ColorHex","ShiftBonusText","ShiftPenaltyText","ATBSpeedMult","EntryATBBoost"
+Arch_Duelist,(PH) Duelist,Rapier,NONE,"(R=0.22,G=0.74,B=0.97,A=1.0)",Evasión y crítico +20% al llevar solo Estoque,Sin arma secundaria,1.2,15
+Arch_Corsair,(PH) Corsair,Rapier,Crossbow,"(R=0.22,G=0.74,B=0.97,A=1.0)",Auto-Prisa (+25% Velocidad ATB al entrar),Sin penalización,1.25,20
+Arch_Arcanist,(PH) Terra Arcanist,Offensive Magic,ANY,"(R=0.96,G=0.25,B=0.37,A=1.0)",Potencia Mágica +50% (Habilita Artema),Freno (-15% Velocidad ATB por peso arcano),0.85,10
+Arch_Chrono,(PH) Chronomancer,Time Magic,ANY,"(R=0.75,G=0.52,B=0.99,A=1.0)",Impulso +30% Barra ATB inmediato al grupo,Defensa Física -10%,1.15,30
+Arch_Cleric,(PH) Soul Cleric,Healing Magic,ANY,"(R=0.29,G=0.87,B=0.50,A=1.0)",Activa Auto-Lázaro y restaura 20% HP al cambiar,ATQ Físico -15%,1.0,15
+Arch_Vanguard,(PH) Vanguard,Crossbow,Rapier,"(R=0.98,G=0.75,B=0.14,A=1.0)",Reducción de daño frontal +20% para el grupo,Velocidad ATB -5%,0.95,15
+Arch_Hybrid,(PH) Hybrid Duelist,ANY,ANY,"(R=0.98,G=0.75,B=0.14,A=1.0)",Crítico +15% durante el turno actual,Arquetipo alterado manualmente en combate,1.05,10

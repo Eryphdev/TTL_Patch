@@ -1,0 +1,8 @@
+"Name","DisplayName","EquipmentSlot","HP","MP","ATQ","MAG","DEF","VEL","LUCK","BonusAP","PassiveName","PassiveDesc","Description"
+Eq_CopperBracer,(PH) Copper Bracer,Armor,50,0,0,0,8,0,0,0,(PH) Guard Stance,Reduce un 5% el daño físico recibido.,Brazalete de cobre estándar del Distrito Relojero.
+Eq_SilkRobe,(PH) Silk Robe,Armor,20,30,0,5,4,1,0,0,(PH) Aether Weave,Aumenta ligeramente la regeneración de MP.,Túnica ligera tejida con hilos conductores de ánima.
+Eq_SteamPlate,(PH) Steam Plate,Armor,120,0,2,0,15,-1,0,0,(PH) Heavy Plating,Aumenta la defensa frente a constructos.,Coraza pesada presurizada por vapor.
+Eq_PHRing,(PH) PH Ring,Ring,0,0,0,0,0,0,2,5,(PH) Capacity Boost,Otorga +5 puntos máximos de AP para equipar habilidades.,Anillo engarzado con un engranaje espiritual.
+Eq_ChronoRing,(PH) Chrono Ring,Ring,0,15,0,3,0,3,0,0,(PH) Shift Haste,Otorga +10% extra de barra ATB al cambiar a este Set.,Anillo sincronizado con las agujas de la Torre.
+Eq_RubyRing,(PH) Ruby Ring,Ring,30,0,6,6,0,0,4,0,(PH) Critical Vein,Aumenta el daño crítico un 12%.,Anillo carmesí que canaliza almas ofensivas.
+Eq_Ring_TBD,(PH) Ring (TBD),Ring,0,0,0,0,0,0,0,0,,,Placeholder de recompensa de misión. Propiedades definitivas pendientes.

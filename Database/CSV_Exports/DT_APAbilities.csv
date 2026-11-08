@@ -1,0 +1,11 @@
+"Name","DisplayName","CategoryIndex","CategoryName","APCost","EffectTag","EffectValue","bUnlockedByDefault","Description"
+Ab_HalfMP,(PH) Mitad Coste MP (Tronn),0,Support,5,MP_COST_MULT,0.5,1,Reduce el consumo de MP de todas las Artes y Magias un 50%.
+Ab_AutoPotion,(PH) Auto-Potion Threshold,0,Support,3,AUTO_HEAL_25,1.0,1,Usa automáticamente un Tónico si el HP baja del 25% en combate.
+Ab_ScanLibra,(PH) Scan / Libra Plus,0,Support,1,SHOW_WEAKNESS,1.0,1,Muestra las debilidades elementales y de arma encima del bloque enemigo.
+Ab_QuadCast,(PH) Ráfaga Mágica x4 (Y'shtola),1,Combat,6,MULTI_HIT_COUNT,4.0,1,Las Artes de Arma y Magias golpean 4 veces seguidas en ráfaga.
+Ab_DualTurn,(PH) Doble Turno (Firion),1,Combat,6,INSTANT_RECHARGE_ATB,78.0,1,"Al ejecutar un Arte de Arma, tu ATB vuelve al 78% instantáneamente una vez."
+Ab_BreakLimit,"(PH) Romper Límite 9,999 (Terra)",1,Combat,3,UNCAPPED_DAMAGE,99999.0,1,"Permite que los golpes superen la barrera de 9,999 de daño."
+Ab_AuraPulse,(PH) Aura Pulse (Staff Mastered),2,Weapon,4,UNLOCK_ART_AURA,1.0,0,Versión permanente de Aura Pulse; se desbloquea al dominar Magic Staff.
+Ab_PhantomLunge,(PH) Phantom Lunge (Rapier Mastered),2,Weapon,3,UNLOCK_ART_LUNGE,1.0,0,Versión permanente de Phantom Lunge; se desbloquea al dominar Rapier.
+Ab_CorsairGambit,(PH) Corsair's Gambit,3,ArchPassive,4,DUAL_WIELD_VEL,1.15,1,Llevar un arma cuerpo a cuerpo y otra a distancia otorga +15% VEL.
+Ab_TimeDilation,(PH) Time Dilation,4,ArchActive,5,SLOW_ALL_ENEMIES,25.0,1,Retrasa a todos los enemigos en la Línea de Tiempo ATB al entrar en combate.
