@@ -1,3 +1,4 @@
 "Name","DisplayName","CategoryIndex","LocationName","bPinnedByDefault","Description"
-Qst_InterruptedCycle,(PH) El Ciclo Interrumpido,0,(PH) Torre del Reloj — Nivel Superior,1,Las muñecas mecánicas están interceptando las almas recién liberadas antes de que regresen al flujo natural. Sube al campanario y desactiva el receptor.
-Qst_BlindWatchmaker,(PH) El Relojero Ciego,1,(PH) Plaza del Péndulo,0,Encuentra 3 Engranajes de Precisión para reparar el órgano mecánico del anciano. La recompensa de anillo sigue siendo un placeholder.
+Qst_Main_01,[PH] Mision Principal 01,0,[PH] Zona de Pruebas - Sector A,1,[PH] Texto descriptivo de relleno para comprobar el ajuste automatico de lineas en el panel del HUD.
+Qst_Main_02,[PH] Mision Principal 02,0,[PH] Zona de Pruebas - Sector B,0,[PH] Segundo bloque de texto generico para verificar la base de datos de misiones principales.
+Qst_Side_01,[PH] Mision Secundaria 01,1,[PH] Distrito Central,0,[PH] Texto de prueba para misiones secundarias opcionales dentro del menu del jugador.
