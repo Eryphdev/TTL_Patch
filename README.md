@@ -6,7 +6,7 @@
 
 Aquest repositori conté el codi font (Blueprints) i els actius d'integració d'Unreal Engine 5 per al projecte **"To Tomorrow’s Life"**. Aquest desenvolupament és el prototip jugable (*vertical slice*) presentat com a Treball Final de Grau (TFG) del Grau en Tècniques d'Interacció Digital i Multimèdia a la Universitat Oberta de Catalunya (UOC).
 
-## 📝 Descripció del Projecte
+##  Descripció del Projecte
 
 "To Tomorrow's Life" és un videojoc de rol per torns en 3D que combina una narrativa ambiental continguda amb un sistema de combat tàctic contemporani. El projecte se centra en el *core gameplay loop* i l'optimització mitjançant un renderitzat no fotorealista (NPR).
 
@@ -18,7 +18,7 @@ Aquest repositori conté el codi font (Blueprints) i els actius d'integració d'
 
 ---
 
-## 🚀 Instruccions per al Tutor / Avaluador (UOC)
+##  Instruccions per al Tutor / Avaluador (UOC)
 
 D'acord amb els requeriments del TFG, tota l'avaluació es pot realitzar des d'aquest repositori.
 
@@ -35,7 +35,7 @@ Si desitgeu inspeccionar la lògica dels *Blueprints*, les interfícies UMG o el
 
 ---
 
-## 📂 Arquitectura del Repositori i Control de Versions
+##  Arquitectura del Repositori i Control de Versions
 
 Aquest repositori a GitHub actua com a centre de codi (Engine i Blueprints). Per garantir el rendiment i complir amb les bones pràctiques de la indústria, l'arquitectura del projecte es divideix de la següent manera:
 
@@ -44,7 +44,7 @@ Aquest repositori a GitHub actua com a centre de codi (Engine i Blueprints). Per
 
 ---
 
-## 🛠️ Stack Tecnològic
+##  Stack Tecnològic
 
 * **Motor Gràfic:** Unreal Engine 5 (Lògica 100% Blueprints).
 * **Gestió de Base de Dades:** DBeaver / SQLite.
@@ -54,7 +54,7 @@ Aquest repositori a GitHub actua com a centre de codi (Engine i Blueprints). Per
 
 ---
 
-## ⚖️ Drets d'Autor i Llicència
+##  Drets d'Autor i Llicència
 
 **© 2026 Ethan Martí Sotelo. Tots els drets reservats.**
 
