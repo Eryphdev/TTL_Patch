@@ -1,12 +1,6 @@
 "Name","ArchetypeName","RightHandWeaponTag","LeftHandWeaponTag","ColorHex","ShiftBonusText","ShiftPenaltyText","ATBSpeedMult","EntryATBBoost"
-Arch_Duelist,(PH) Duelist,RAPIER,NONE,"(R=0.22,G=0.74,B=0.97,A=1.0)",[PH] +15% Crit Rate,[PH] -10% Physical Def,1.15,10
-Arch_Corsair,(PH) Corsair,RAPIER,CROSSBOW,"(R=0.22,G=0.74,B=0.97,A=1.0)",[PH] +20% Speed,[PH] -10% Magic Def,1.25,15
-Arch_Spellblade,(PH) Spellblade,RAPIER,GRIMOIRE,"(R=0.60,G=0.40,B=0.95,A=1.0)",[PH] +15% Elem Damage,[PH] -10% Max HP,1.1,10
-Arch_Vanguard,(PH) Vanguard,RAPIER,ANY,"(R=0.98,G=0.75,B=0.14,A=1.0)",[PH] +25% Aggro & Guard,[PH] -10% Evasion,1.0,10
-Arch_Chrono,(PH) Chronomancer,BOW,ANY,"(R=0.75,G=0.52,B=0.99,A=1.0)",[PH] +20% ATB Haste,[PH] -15% Physical Def,1.3,20
-Arch_Arcanist,(PH) Terra Arcanist,STAFF,GRIMOIRE,"(R=0.96,G=0.25,B=0.37,A=1.0)",[PH] +25% Magic Attack,[PH] -15% Move Speed,0.95,5
-Arch_Cleric,(PH) Soul Cleric,STAFF,NONE,"(R=0.29,G=0.87,B=0.50,A=1.0)",[PH] +25% Healing Output,[PH] -15% Physical Atk,1.05,10
-Arch_Sage,(PH) Mystic Sage,STAFF,ANY,"(R=0.29,G=0.87,B=0.50,A=1.0)",[PH] -20% MP Cost,[PH] -10% Physical Def,1.0,10
-Arch_Artillerist,(PH) Artillerist,CROSSBOW,ANY,"(R=0.98,G=0.75,B=0.14,A=1.0)",[PH] +20% Ranged Piercing,[PH] -10% Magic Def,1.1,10
-Arch_Scholar,(PH) Scholar,GRIMOIRE,ANY,"(R=0.96,G=0.25,B=0.37,A=1.0)",[PH] +15% Debuff Chance,[PH] -10% Max HP,1.0,10
-Arch_Freelancer,(PH) Freelancer,ANY,ANY,"(R=0.75,G=0.78,B=0.82,A=1.0)",[PH] Balanced Stance,[PH] None,1.0,0
+Arch_Luchador,Luchador,Weapon.None,Weapon.None,"(R=0.58,G=0.64,B=0.72,A=1.0)",'+10% ATQ físico sin armas,Sin artes de arma equipadas,1.0,10
+Arch_Lancer,Lancero,Weapon.Rapier,Weapon.Rapier,"(R=0.22,G=0.74,B=0.97,A=1.0)",'+15% crítico en ráfaga,'-5% DEF,1.05,15
+Arch_Corsair,Corsario,Weapon.Rapier,Weapon.Crossbow,"(R=0.96,G=0.62,B=0.04,A=1.0)",'+20% velocidad ATB,'-10% MAG,1.15,20
+Arch_TimeRanger,Montaraz Temporal,Weapon.Crossbow,Weapon.ChronoBow,"(R=0.06,G=0.73,B=0.51,A=1.0)",Debuffs duran +1 turno,'-5% HP máx.,1.1,18
+Arch_Arcanist,Arcanista,Weapon.MagicStaff,Weapon.Grimoire,"(R=0.66,G=0.33,B=0.97,A=1.0)",'+20% MAG y curación,'-10% DEF física,0.95,12

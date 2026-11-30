@@ -1,3 +1,11 @@
-"Name","DisplayName","Level","MaxHP","ATBSpeed","DropItemID","RewardWeaponXP","RewardSkillXP","Mult_Rapier","Mult_Crossbow","Mult_ChronoBow","Mult_MagicStaff","Mult_Grimoire","Lore"
-Enm_Dummy_01,(PH) Maniqui de Combate,14,4500,0.25,,150,220,1.0,1.0,1.0,1.0,1.0,
-Enm_Soldier_01,(PH) Guardia de Prueba,14,4500,0.25,,150,220,1.0,1.0,1.0,1.0,1.0,
+"Name","DisplayName","Level","MaxHP","ATBSpeed","DropItemID","RewardWeaponXP","RewardSkillXP","Mult_Rapier","Mult_Crossbow","Mult_ChronoBow","Mult_MagicStaff","Mult_Grimoire","Lore","BaseAttack"
+Enm_Floor_01,Autómata Desgastado,1,450,10.0,,100,120,1.25,1.0,1.0,1.25,1.0,Unidad básica de vigilancia con articulaciones oxidadas.,45
+Enm_Floor_02,Marioneta Veloz,1,380,12.0,,120,140,0.75,1.5,1.25,1.0,1.0,Muñeca ligera que esquiva estocadas cortas pero cae rápido ante proyectiles.,48
+Enm_Floor_03,Centinela de Porcelana,1,520,9.0,,140,160,0.7,0.7,1.0,1.5,1.5,"Coraza rígida capaz de desviar acero, pero vulnerable a descargas mágicas.",44
+Enm_Floor_04,Tejedor de Hilos,1,410,11.5,,160,180,1.5,1.25,1.0,0.7,0.7,Manipula fragmentos de alma a distancia; sus barreras ceden ante daño físico.,52
+Enm_Floor_05,Guardián del Reloj,1,620,10.5,,250,300,1.25,0.8,1.5,1.0,1.0,Miniboss mecánico sincronizado con el péndulo de la torre.,50
+Enm_Floor_06,Acróbata Mecánico,1,390,12.5,,180,210,0.7,1.0,1.5,1.25,1.0,Se desplaza a saltos erráticos; vulnerable a arcos temporales.,50
+Enm_Floor_07,Recolector de Almas,1,460,10.5,,200,230,1.5,1.0,1.0,0.6,1.25,Acumula energía residual de las muñecas caídas para lanzar golpes pesados.,54
+Enm_Floor_08,Coloso de Latón,1,580,8.5,,220,260,0.6,0.7,1.25,1.5,1.0,Armazón lento de aleación gruesa diseñado para resistir asaltos prolongados.,46
+Enm_Floor_09,Dama de Cuerda,1,510,11.5,,260,300,1.0,1.5,0.75,1.0,1.5,Escolta personal de la cámara superior; castiga combates sin curación.,53
+Enm_Floor_10,Soberana Autómata,1,750,11.5,,500,600,1.0,1.0,1.25,1.0,1.25,Jefatura final de la torre. Canaliza almas retenidas para acelerar el combate.,55

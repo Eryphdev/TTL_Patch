@@ -1,5 +1,4 @@
 "Name","DisplayName","StartLevel","BaseHP","BaseMP","BaseATQ","BaseMAG","BaseDEF","BaseVEL","BaseLUCK","MaxAP","UltimateID","Set1_Right","Set1_Left","Set1_Armor","Set1_Ring1","Set1_Ring2","Set2_Right","Set2_Left","Set2_Armor","Set2_Ring1","Set2_Ring2","Set3_Right","Set3_Left","Set3_Armor","Set3_Ring1","Set3_Ring2"
-Char_Kael,(PH) Kael,14,800,97,20,16,20,6,6,20,Ult_Revenge_Kael,Wep_Rapier,Wep_Crossbow,Eq_CopperBracer,Eq_PHRing,Eq_RubyRing,Wep_Grimoire,Wep_ChronoBow,Eq_SilkRobe,Eq_ChronoRing,Eq_PHRing,Wep_MagicStaff,Wep_Rapier,Eq_CopperBracer,Eq_RubyRing,
-Char_Lyra,(PH) Lyra,14,640,145,12,26,16,9,10,22,Ult_Revenge_Lyra,Wep_ChronoBow,Wep_MagicStaff,Eq_SilkRobe,Eq_ChronoRing,Eq_PHRing,Wep_Grimoire,Wep_MagicStaff,Eq_SilkRobe,Eq_RubyRing,Eq_PHRing,Wep_Rapier,Wep_ChronoBow,Eq_CopperBracer,Eq_ChronoRing,
-Char_Vane,(PH) Vane,15,1050,60,28,8,32,5,5,18,Ult_Revenge_Vane,Wep_Crossbow,Wep_Rapier,Eq_SteamPlate,Eq_RubyRing,Eq_PHRing,Wep_Rapier,Wep_Rapier,Eq_CopperBracer,Eq_RubyRing,Eq_ChronoRing,Wep_MagicStaff,Wep_Crossbow,Eq_SteamPlate,Eq_PHRing,
-Char_Soraia,(PH) Soraia,13,720,110,18,22,19,11,9,20,Ult_Revenge_Soraia,Wep_Grimoire,Wep_Crossbow,Eq_SilkRobe,Eq_RubyRing,Eq_ChronoRing,Wep_ChronoBow,Wep_Rapier,Eq_CopperBracer,Eq_PHRing,,Wep_MagicStaff,Wep_Grimoire,Eq_SilkRobe,Eq_PHRing,
+Char_Kael,Kael,1,800,97,20,16,20,6,6,20,Ult_Kael,,,,,,,,,,,,,,,
+Char_Lyra,Lyra,1,740,115,18,22,16,8,8,20,Ult_Kael,,,,,,,,,,,,,,,
+Char_Soren,Soren,1,860,85,22,14,24,6,6,20,Ult_Kael,,,,,,,,,,,,,,,

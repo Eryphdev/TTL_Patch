@@ -1,6 +1,1 @@
 "Name","DisplayName","CategoryIndex","EffectType","EffectValue","StartQty","Description"
-Itm_ClockTonic,(PH) Tónico Relojero,0,HEAL_HP,150,6,Restaura 150 HP a un aliado. Elaborado con hierbas y aceite destilado.
-Itm_AnimaEther,(PH) Éter de Ánima,0,HEAL_MP,40,4,Restaura 40 MP. Contiene resonancia espiritual purificada.
-Itm_BrassGear,(PH) Engranaje de Latón,1,MATERIAL,0,14,Material de mejora soltado por autómatas. Usado para reforzar ballestas.
-Itm_DollCore,(PH) Núcleo de Muñeca,1,MATERIAL,0,4,Núcleo de porcelana arrebatado a las muñecas cosechadoras de almas.
-Itm_BrokenWatch,(PH) Reloj de Bolsillo Roto,2,KEY_ITEM,0,1,Objeto Clave. Detenido a las 22:03 en la noche en que se interrumpió el ciclo.

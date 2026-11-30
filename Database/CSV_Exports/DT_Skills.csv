@@ -1,5 +1,1 @@
 "Name","DisplayName","WeaponTag","MaxLvl","BaseXPReq","Description","UnlockLvl1","UnlockLvl5","UnlockLvl10","UnlockLvl15"
-Sk_Rapier,(PH) Rapier Mastery,Rapier,15,1200,Domina las estocadas de precisión y posturas de contraataque con estoques.,(PH) Estocada Rápida (Activa),(PH) ATQ +5 con Estoque (Pasiva),(PH) Riposte Stance (Pasiva Arquetipo),(PH) Grand Duelist (Maestría Total)
-Sk_Crossbow,(PH) Crossbow Artillerist,Crossbow,15,900,Mejora los disparos secundarios y virotes de interrupción en la barra ATB.,(PH) Quick Shot (Activa),(PH) Armor Piercer (Pasiva),(PH) Scatter Volley (Activa),(PH) Sniper Precision (Maestría Total)
-Sk_TimeMagic,(PH) Time Magic,Time Magic,15,1500,Manipula la velocidad de aliados y enemigos en la Línea de Tiempo ATB.,(PH) Haste (Magia Activa),(PH) Slowga (Magia Activa),(PH) Cast Speed Up (Pasiva),(PH) Chronos Avatar (Maestría Total)
-Sk_OffMagic,(PH) Offensive Magic,Offensive Magic,15,1000,Canaliza energía espiritual para quebrantar la guardia de constructos.,(PH) Soul Bolt (Magia Activa),(PH) MP Cost -10% (Pasiva),(PH) Abyssal Nova (Magia Activa),(PH) Archmage Soul (Maestría Total)

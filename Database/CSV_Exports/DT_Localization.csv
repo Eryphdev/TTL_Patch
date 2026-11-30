@@ -1,0 +1,20 @@
+"Name","Category","es","ca","en","fr","de","ja"
+UI_MENU_NEWGAME,UI_Menu,Nueva Partida,Nova Partida,New Game,Nouvelle Partie,Neues Spiel,ニューゲーム
+UI_MENU_TOWERMODE,UI_Menu,Modo Torre,Mode Torre,Tower Mode,Mode Tour,Turm-Modus,タワーモード
+UI_MENU_LOADGAME,UI_Menu,Cargar Partida,Carregar Partida,Load Game,Charger la Partie,Spiel Laden,ロードゲーム
+UI_MENU_OPTIONS,UI_Menu,Opciones,Opcions,Options,Options,Optionen,オプション
+UI_MENU_QUIT,UI_Menu,Salir del Juego,Sortir del Joc,Quit Game,Quitter le Jeu,Spiel Beenden,ゲーム終了
+ARCH_LUCHADOR_NAME,Archetypes,Luchador,Lluitador,Brawler,Combattant,Kämpfer,格闘家
+FORM_LONEWOLF_NAME,Formations,Lobo Solitario,Llop Solitari,Lone Wolf,Loup Solitaire,Einsamer Wolf,一匹狼
+AB_FIRSTAID_NAME,Abilities,Primeros Auxilios,Primers Auxilis,First Aid,Premiers Secours,Erste Hilfe,応急処置
+AB_RAPIER_NAME,Abilities,Estocada Triple,Estocada Triple,Triple Thrust,Triple Estoc,Dreifachstoß,三連突き
+AB_CHRONO_NAME,Abilities,Disparo Temporal,Tret Temporal,Chrono Shot,Tir Temporel,Zeitschuss,クロノショット
+AB_STAFF_NAME,Abilities,Cura,Cura,Cure,Soin,Heilung,ヒール
+AB_GRIMOIRE_NAME,Abilities,Piro,Foc,Fire,Feu,Feuer,ファイア
+ENM_FLOOR_01_NAME,Enemies,Autómata Desgastado,Autòmat Desgastat,Worn Automaton,Automate Usé,Abgenutzter Automat,古びた自動人形
+ENM_FLOOR_10_NAME,Enemies,Soberana Autómata,Sobirana Autòmata,Sovereign Automaton,Souveraine Automate,Souveräne Automatin,自動人形の女王
+UI_CARD_WPN_UP_FMT,UI_Cards,{Nombre} (SUBE A NV.{Lvl}),{Nombre} (PUJA A NV.{Lvl}),{Nombre} (UPGRADE TO LV.{Lvl}),{Nombre} (PASSE AU NV.{Lvl}),{Nombre} (STEIGT AUF LV.{Lvl}),{Nombre}（Lv.{Lvl}へ強化）
+UI_CARD_WPN_DESC,UI_Cards,Equípala en el menú o súbela al Nv.3 para dominar su habilidad.,Equipa-la al menú o puja-la al Nv.3 per dominar la seva habilitat.,Equip it in the menu or reach Lv.3 to master its ability permanently.,Équipez-la au menu ou atteignez le Nv.3 pour maîtriser sa compétence.,"Im Menü ausrüsten oder auf Lv.3 bringen, um die Fähigkeit zu meistern.",メニューで装備、またはLv.3でアビリティを永久習得。
+UI_CARD_WPN_NEW_FMT,UI_Cards,{Nombre} (NUEVA NV.1),{Nombre} (NOVA NV.1),{Nombre} (NEW LV.1),{Nombre} (NOUVELLE NV.1),{Nombre} (NEU LV.1),{Nombre}（新規 Lv.1）
+UI_CARD_WPN_MAX_FMT,UI_Cards,{Nombre} (NV. MAX),{Nombre} (NV. MÀX),{Nombre} (MAX LV.),{Nombre} (NV. MAX),{Nombre} (MAX LV.),{Nombre}（最大Lv）
+UI_CARD_WPN_DETAIL_FMT,UI_Cards,ATQ +{ATQ} · MAG +{MAG} | {Arte} ({MP} MP): {Desc},ATQ +{ATQ} · MAG +{MAG} | {Arte} ({MP} MP): {Desc},ATK +{ATQ} · MAG +{MAG} | {Arte} ({MP} MP): {Desc},ATQ +{ATQ} · MAG +{MAG} | {Arte} ({MP} PM) : {Desc},ANG +{ATQ} · MAG +{MAG} | {Arte} ({MP} MP): {Desc},攻撃+{ATQ}・魔力+{MAG}｜{Arte}（{MP} MP）：{Desc}

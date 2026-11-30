@@ -1,5 +1,2 @@
 "Name","DisplayName","MeterName","MeterKey","RequiredRV","BasePower","OrbThemeColorHex","Description"
-Ult_Revenge_Kael,(PH) Revenge: Réquiem de Almas,(PH) Revenge Value,RevengeValue,100,2800,"(R=0.88,G=0.11,B=0.28,A=1.0)",(PH) Habilidad definitiva de Kael. Se activa al llenar el medidor (PH) Revenge Value.
-Ult_Revenge_Lyra,(PH) Revenge: Colapso Temporal,(PH) Revenge Value,RevengeValue,100,2600,"(R=0.75,G=0.52,B=0.99,A=1.0)",(PH) Habilidad definitiva de Lyra. Se activa al llenar el medidor (PH) Revenge Value.
-Ult_Revenge_Vane,(PH) Revenge: Bastión de Vapor,(PH) Revenge Value,RevengeValue,100,3100,"(R=0.98,G=0.75,B=0.14,A=1.0)",(PH) Habilidad definitiva de Vane. Se activa al llenar el medidor (PH) Revenge Value.
-Ult_Revenge_Soraia,(PH) Revenge: Eclipse de Ánima,(PH) Revenge Value,RevengeValue,100,2750,"(R=0.22,G=0.74,B=0.97,A=1.0)",(PH) Habilidad definitiva de Soraia. Se activa al llenar el medidor (PH) Revenge Value.
+Ult_Kael,Ruptura del Péndulo,Revenge Value,RevengeValue,100,2500,"(R=0.88,G=0.11,B=0.28,A=1.0)",Descarga definitiva al alcanzar 100% RV.
